@@ -1,0 +1,13 @@
+pandas
+numpy
+scipy
+scikit-learn
+plotly
+streamlit
+pyinform
+pycopent
+matplotlib
+jupyter
+ipython
+pytest
+torch  # optional for later deep learning work
